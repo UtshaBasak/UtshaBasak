@@ -1,0 +1,344 @@
+{
+  "updated": "2027-01-02T06:39:59+00:00",
+  "user": {
+    "login": "UtshaBasak",
+    "name": "Utsha Basak",
+    "bio": "Computer Science Graduate From BRAC University",
+    "location": "Dhaka",
+    "blog": "",
+    "followers": 5,
+    "following": 21,
+    "publicRepos": 16,
+    "joined": "2023-05-26T19:07:18Z"
+  },
+  "totals": {
+    "stars": 18,
+    "forks": 3,
+    "watchers": 14,
+    "projects": 15,
+    "clones": 54374,
+    "views": 487,
+    "commits": 3408
+  },
+  "trafficSince": "2026-10-24",
+  "contributions": {
+    "lastYear": 3593,
+    "activeDays": 76,
+    "longestStreak": {
+      "days": 11,
+      "from": "2026-12-22",
+      "to": "2027-01-01"
+    }
+  },
+  "languages": [
+    {
+      "name": "Python",
+      "percent": 54.4
+    },
+    {
+      "name": "TypeScript",
+      "percent": 18.8
+    },
+    {
+      "name": "JavaScript",
+      "percent": 13.0
+    },
+    {
+      "name": "Kotlin",
+      "percent": 10.1
+    },
+    {
+      "name": "CSS",
+      "percent": 1.6
+    },
+    {
+      "name": "TeX",
+      "percent": 0.4
+    },
+    {
+      "name": "Jinja",
+      "percent": 0.4
+    },
+    {
+      "name": "HTML",
+      "percent": 0.3
+    }
+  ],
+  "projects": [
+    {
+      "name": "Prohori",
+      "language": "Python",
+      "color": "#3572A5",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "clones": 38680,
+      "views": 301,
+      "commits": 1666,
+      "description": "Security operations on one PC: turn raw logs into scored, MITRE ATT&CK-mapped incidents with 158 tested rules, and guard your Windows PC and AI coding agents with live detection, checks of links and packages, undoable response and a guided plan if you think you were hacked. Offline by default.",
+      "url": "https://github.com/UtshaBasak/Prohori",
+      "homepage": "https://utshabasak.github.io/Prohori/",
+      "created": "2026-10-24T19:53:23Z",
+      "pushed": "2027-01-01T11:49:12Z",
+      "fork": false
+    },
+    {
+      "name": "BookStoreBD",
+      "language": "TypeScript",
+      "color": "#3178c6",
+      "stars": 3,
+      "forks": 0,
+      "watchers": 1,
+      "clones": 4281,
+      "views": 54,
+      "commits": 522,
+      "description": "A full-stack marketplace for new and second-hand books in Bangladesh \u2014 built with MERN and TypeScript, it has role-based access, Bangla\u2013English search, voice search, order tracking, real-time buyer\u2013seller chat, a wanted board, reviews, admin analytics with auto moderation, AI chatbot and many more!",
+      "url": "https://github.com/UtshaBasak/BookStoreBD",
+      "homepage": "https://bookstorebd-loum.onrender.com",
+      "created": "2026-09-28T15:13:04Z",
+      "pushed": "2027-01-01T11:41:37Z",
+      "fork": false
+    },
+    {
+      "name": "UrbanNest_Secure",
+      "language": "JavaScript",
+      "color": "#f1e05a",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "clones": 2653,
+      "views": 7,
+      "commits": 283,
+      "description": "UrbanNest_Secure \u2014 A property rental platform built around a hand-written cryptographic core.  Owners list properties, tenants book and review them, and every piece of personal data is encrypted before it reaches the database. RSA, ECC, SHA-512 and CBC-MAC are written from scratch with JavaScript BigInt arithmetic.",
+      "url": "https://github.com/UtshaBasak/UrbanNest_Secure",
+      "homepage": "https://urbannest-secure.onrender.com",
+      "created": "2026-04-10T19:23:00Z",
+      "pushed": "2027-01-01T16:25:11Z",
+      "fork": false
+    },
+    {
+      "name": "UrbanNest",
+      "language": "JavaScript",
+      "color": "#f1e05a",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "clones": 2630,
+      "views": 11,
+      "commits": 279,
+      "description": "Rent homes, shops, offices and land in Bangladesh straight from their owners. React, Express and MongoDB: bookings, early leaves, reviews, comparison and an admin area.",
+      "url": "https://github.com/UtshaBasak/UrbanNest",
+      "homepage": "https://urbannest-bd.onrender.com",
+      "created": "2025-08-03T19:58:07Z",
+      "pushed": "2027-01-01T10:59:00Z",
+      "fork": false
+    },
+    {
+      "name": "BookStoreBD-Android",
+      "language": "Kotlin",
+      "color": "#A97BFF",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "clones": 2926,
+      "views": 6,
+      "commits": 199,
+      "description": "The native Android app for BookStoreBD, the marketplace for new and second-hand books in Bangladesh \u2014 Kotlin, Jetpack Compose and Material 3, with Bangla\u2013English search, secure sign-in, offline-friendly browsing, dark mode, full Bangla support, and many more!",
+      "url": "https://github.com/UtshaBasak/BookStoreBD-Android",
+      "homepage": "https://bookstorebd-loum.onrender.com",
+      "created": "2026-10-10T18:32:22Z",
+      "pushed": "2027-01-01T10:57:06Z",
+      "fork": false
+    },
+    {
+      "name": "GNN-BERT-Music-Context-Understanding",
+      "language": "Python",
+      "color": "#3572A5",
+      "stars": 1,
+      "forks": 1,
+      "watchers": 1,
+      "clones": 565,
+      "views": 37,
+      "commits": 124,
+      "description": "A hybrid BERT + Graph Neural Network system for music context understanding, over four tasks and four baselines. The whole pipeline runs end to end on synthetic data in about two minutes on a CPU, so every module can be developed and tested before the real feature caches exist.",
+      "url": "https://github.com/UtshaBasak/GNN-BERT-Music-Context-Understanding",
+      "homepage": "",
+      "created": "2026-09-05T15:26:24Z",
+      "pushed": "2027-01-01T11:42:35Z",
+      "fork": false
+    },
+    {
+      "name": "MernBookstore",
+      "language": "JavaScript",
+      "color": "#f1e05a",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "clones": 296,
+      "views": 1,
+      "commits": 120,
+      "description": "A full-featured BookStoreBD with authentication, role-based access (Admin, Seller, Buyer), cart & wishlist, order tracking, real-time chat, and protected routes.",
+      "url": "https://github.com/UtshaBasak/MernBookstore",
+      "homepage": "",
+      "created": "2025-04-15T14:09:27Z",
+      "pushed": "2026-12-27T10:45:33Z",
+      "fork": true
+    },
+    {
+      "name": "Predicting-Credit-Card-Fraud",
+      "language": "Python",
+      "color": "#3572A5",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "clones": 783,
+      "views": 0,
+      "commits": 65,
+      "description": "Kaggle Playground Series - Season 6 Episode 11. Yao Yan, Walter Reade, Elizabeth Park. Predicting Credit Card Fraud. https://www.kaggle.com/competitions/playground-series-s6e11, 2026. Kaggle.",
+      "url": "https://github.com/UtshaBasak/Predicting-Credit-Card-Fraud",
+      "homepage": "",
+      "created": "2026-11-30T15:00:40Z",
+      "pushed": "2026-12-30T13:52:06Z",
+      "fork": false
+    },
+    {
+      "name": "Blood-Donation-Camp",
+      "language": "Python",
+      "color": "#3572A5",
+      "stars": 3,
+      "forks": 2,
+      "watchers": 1,
+      "clones": 314,
+      "views": 18,
+      "commits": 44,
+      "description": "A Django blood bank management system that connects donors, recipients and branch blood banks across Dhaka.",
+      "url": "https://github.com/UtshaBasak/Blood-Donation-Camp",
+      "homepage": "",
+      "created": "2024-10-27T20:51:27Z",
+      "pushed": "2026-12-13T13:55:56Z",
+      "fork": false
+    },
+    {
+      "name": "CSE422_Project",
+      "language": "Python",
+      "color": "#3572A5",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "clones": 256,
+      "views": 14,
+      "commits": 24,
+      "description": "A supervised machine learning project that predicts the outcome of a personal loan application from applicant demographics, financial history, and loan terms.",
+      "url": "https://github.com/UtshaBasak/CSE422_Project",
+      "homepage": "",
+      "created": "2026-09-20T10:33:43Z",
+      "pushed": "2026-12-22T12:16:33Z",
+      "fork": false
+    },
+    {
+      "name": "EndlessDriver",
+      "language": "Python",
+      "color": "#3572A5",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "clones": 212,
+      "views": 4,
+      "commits": 19,
+      "description": "Drive as far as you can, collect coins, and avoid obstacles! A 3D endless lane-racing game built from scratch in Python with PyOpenGL and GLUT \u2014 no game engine, no external assets. Every car, tree, coin and raindrop is drawn with raw OpenGL primitives.",
+      "url": "https://github.com/UtshaBasak/EndlessDriver",
+      "homepage": "",
+      "created": "2025-09-07T05:58:03Z",
+      "pushed": "2026-12-22T12:16:55Z",
+      "fork": false
+    },
+    {
+      "name": "SimpleFS",
+      "language": "C",
+      "color": "#555555",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "clones": 226,
+      "views": 4,
+      "commits": 18,
+      "description": "Implementation of a Simple File System in C programming language.",
+      "url": "https://github.com/UtshaBasak/SimpleFS",
+      "homepage": "",
+      "created": "2026-09-20T02:19:12Z",
+      "pushed": "2026-12-13T13:50:07Z",
+      "fork": false
+    },
+    {
+      "name": "SmartCity",
+      "language": "Packet Tracer",
+      "color": "#1ba0d7",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "clones": 205,
+      "views": 13,
+      "commits": 16,
+      "description": "A Cisco Packet Tracer implementation of an enterprise network for SmartCity Healthcare.",
+      "url": "https://github.com/UtshaBasak/SmartCity",
+      "homepage": "",
+      "created": "2026-09-21T02:28:07Z",
+      "pushed": "2026-12-13T13:57:52Z",
+      "fork": false
+    },
+    {
+      "name": "Obscura",
+      "language": "Python",
+      "color": "#3572A5",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "clones": 107,
+      "views": 2,
+      "commits": 15,
+      "description": "Predict methane, NO2, CO, aerosol and fire intensity around unseen industrial sites from Sentinel-2 images and weather. 8th of 88 in the Kaggle OBSCURA competition.",
+      "url": "https://github.com/UtshaBasak/Obscura",
+      "homepage": "https://www.kaggle.com/competitions/obscura",
+      "created": "2026-12-30T13:02:54Z",
+      "pushed": "2026-12-30T14:04:58Z",
+      "fork": false
+    },
+    {
+      "name": "CSE321_VSFS",
+      "language": "C",
+      "color": "#555555",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "clones": 240,
+      "views": 15,
+      "commits": 14,
+      "description": "A Journaling File System in C programming language.",
+      "url": "https://github.com/UtshaBasak/CSE321_VSFS",
+      "homepage": "",
+      "created": "2026-09-20T09:13:20Z",
+      "pushed": "2026-12-13T13:51:49Z",
+      "fork": false
+    }
+  ],
+  "education": [
+    {
+      "school": "BRAC University",
+      "city": "Dhaka",
+      "qualification": "BSc in Computer Science",
+      "year": "September 2026"
+    },
+    {
+      "school": "Notre Dame College",
+      "city": "Dhaka",
+      "qualification": "Higher Secondary Certificate (HSC)",
+      "year": "2020"
+    },
+    {
+      "school": "Bindu Basini Govt. Boys' High School",
+      "city": "Tangail",
+      "qualification": "Secondary School Certificate (SSC)",
+      "year": "2018"
+    }
+  ]
+}
